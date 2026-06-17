@@ -25,14 +25,14 @@ if st.button("Ask"):
 
     st.subheader("Sources")
 
-for source in data["sources"]:
-
-    with st.expander(
-        f"Score: {source['score']:.3f}"
-    ):
-        st.write(
-            source["snippet"]
-        )
+    for source in data["sources"]:
+    
+        with st.expander(
+            f"Score: {source['score']:.3f}"
+        ):
+            st.write(
+                source["snippet"]
+            )
 
 st.sidebar.title("Analytics")
 
