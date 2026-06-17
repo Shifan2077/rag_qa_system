@@ -277,3 +277,5 @@ Response:
 This project is built around the AWS Customer Agreement document provided in the assessment instructions. All answers are generated using Retrieval-Augmented Generation (RAG) and are grounded in the document content retrieved from the FAISS vector database.
 
 Gemini API keys are not included in this repository. A valid `GEMINI_API_KEY` must be supplied through a local `.env` file.
+
+The assessment specifies a single fixed data source (AWS Customer Agreement PDF). Therefore, the application is designed around this document and does not support arbitrary PDF uploads. The /ingest endpoint processes and embeds the provided AWS Customer Agreement document into the vector store. Once ingestion is completed, the document remains available for all subsequent queries.
